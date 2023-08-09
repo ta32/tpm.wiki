@@ -35,6 +35,8 @@ I plan on minimizing third-party dependencies to this project to reduce the poss
 ![image](https://github.com/ta32/tpm/assets/26617779/4c4dd784-6875-48fe-a275-c04078fe45c6)
 ![image](https://github.com/ta32/tpm/assets/26617779/2c988ce4-fa65-4c39-9673-caaf4e1f4a37)
 ![image](https://github.com/ta32/tpm/assets/26617779/3fffa261-8575-49bd-be5c-7e8be5e1754f)
+The position of the randomized number pad is shown on the hardware wallet screen.
+The only thing captured by an attacker would be the length of your pin. Trezor Model T, has its own screen for pin entry.
 ![image](https://github.com/ta32/tpm/assets/26617779/4cbc92e0-d304-4015-ace8-565a846ab3b4)
 
 
