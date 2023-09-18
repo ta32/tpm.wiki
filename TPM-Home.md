@@ -1,8 +1,8 @@
 # Why TPM?
 
-*A free and open-source password manager.
-*A password manager that safeguards all your passwords without the need for a master password.
-*A password manager wherein the encrypted passwords, when synced online, are stored in an account that you own.
+* A free and open-source password manager.
+* A password manager that safeguards all your passwords without the need for a master password.
+* A password manager wherein the encrypted passwords, when synced online, are stored in an account that you own.
 
 These requirements were previously fulfilled by the Trezor Password Manager (TPM), which, unfortunately, has been deprecated.
 
