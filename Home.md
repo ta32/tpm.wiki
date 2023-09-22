@@ -8,8 +8,6 @@ These requirements were previously fulfilled by the Trezor Password Manager (TPM
 
 # Project Goals
 
-Here's a revised version of your project description with corrections for grammar and clarity:
-
 The Temporary Password Manager (TPM) serves as a replacement for the now-deprecated Trezor Password Manager, a Chrome extension originally developed by Satoshi Labs. The original extension was discontinued due to the extensive modifications required to make it compatible with the new Chrome extension API (MV3).
 
 Our project involves rewriting the TPM Chrome extension, with the objective of replicating its existing functionalities in a progressive web app (PWA) format. PWAs are web apps that employ a service worker functioning as a proxy, capable of caching data and enabling offline usage.
